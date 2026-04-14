@@ -1,0 +1,120 @@
+[
+  {
+    "contaminant_name": "Trichloroethylene (TCE)",
+    "cas_number": "79-01-6",
+    "type": "Volatile Organic Compound (VOC)",
+    "regulatory_threshold": {
+      "soil_control_standard_general": "60 mg/kg",
+      "groundwater_control_standard_category_1": "0.005 mg/L",
+      "groundwater_control_standard_category_2": "0.050 mg/L",
+      "agency": "Taiwan Ministry of Environment (MOENV)"
+    },
+    "health_impacts": [
+      "Carcinogenic (kidney, liver, and non-Hodgkin lymphoma)",
+      "Central nervous system depression (dizziness, headaches, confusion)",
+      "Liver and kidney damage upon chronic exposure"
+    ],
+    "recommended_remediation": [
+      "Soil Vapor Extraction (SVE)",
+      "In-Situ Chemical Oxidation (ISCO)",
+      "Air Sparging",
+      "Enhanced Bioremediation (Reductive Dechlorination)"
+    ]
+  },
+  {
+    "contaminant_name": "Lead (Pb)",
+    "cas_number": "7439-92-1",
+    "type": "Heavy Metal",
+    "regulatory_threshold": {
+      "soil_control_standard_general": "1000 mg/kg",
+      "soil_control_standard_farmland": "300 mg/kg",
+      "groundwater_control_standard_category_1": "0.050 mg/L",
+      "groundwater_control_standard_category_2": "0.50 mg/L",
+      "agency": "Taiwan Ministry of Environment (MOENV)"
+    },
+    "health_impacts": [
+      "Neurological damage and cognitive impairment (especially in children)",
+      "Kidney dysfunction",
+      "Cardiovascular effects (high blood pressure, heart disease)",
+      "Anemia and interference with hemoglobin synthesis"
+    ],
+    "recommended_remediation": [
+      "Soil Washing",
+      "Solidification/Stabilization",
+      "Excavation and Off-site Disposal",
+      "Phytoremediation (for low-level contamination)"
+    ]
+  },
+  {
+    "contaminant_name": "Cadmium (Cd)",
+    "cas_number": "7440-43-9",
+    "type": "Heavy Metal",
+    "regulatory_threshold": {
+      "soil_control_standard_general": "20 mg/kg",
+      "soil_control_standard_farmland": "5 mg/kg",
+      "groundwater_control_standard_category_1": "0.005 mg/L",
+      "groundwater_control_standard_category_2": "0.050 mg/L",
+      "agency": "Taiwan Ministry of Environment (MOENV)"
+    },
+    "health_impacts": [
+      "Chronic kidney disease and renal failure",
+      "Bone demineralization (Itai-itai disease, osteoporosis)",
+      "Carcinogenic (lung, prostate, and kidney)",
+      "Respiratory damage when inhaled"
+    ],
+    "recommended_remediation": [
+      "Soil Washing",
+      "Solidification/Stabilization",
+      "Electrokinetic Remediation",
+      "Excavation and Secure Landfilling"
+    ]
+  },
+  {
+    "contaminant_name": "Chromium (Cr)",
+    "cas_number": "7440-47-3",
+    "type": "Heavy Metal",
+    "regulatory_threshold": {
+      "soil_control_standard_general": "250 mg/kg",
+      "soil_control_standard_farmland": "250 mg/kg",
+      "groundwater_control_standard_category_1": "0.050 mg/L",
+      "groundwater_control_standard_category_2": "0.50 mg/L",
+      "agency": "Taiwan Ministry of Environment (MOENV)"
+    },
+    "health_impacts": [
+      "Hexavalent Chromium (Cr(VI)) is highly toxic and carcinogenic (lung cancer via inhalation)",
+      "Liver and kidney damage",
+      "Skin irritation, allergic contact dermatitis, and ulcers (chrome holes)",
+      "Gastrointestinal and respiratory tract irritation"
+    ],
+    "recommended_remediation": [
+      "In-Situ Chemical Reduction (ISCR) (converting Cr(VI) to less mobile/toxic Cr(III))",
+      "Soil Washing",
+      "Permeable Reactive Barriers (PRBs) using zero-valent iron (ZVI)",
+      "Excavation and Ex-Situ Stabilization"
+    ]
+  },
+  {
+    "contaminant_name": "Arsenic (As)",
+    "cas_number": "7440-38-2",
+    "type": "Metalloid",
+    "regulatory_threshold": {
+      "soil_control_standard_general": "60 mg/kg",
+      "soil_control_standard_farmland": "60 mg/kg",
+      "groundwater_control_standard_category_1": "0.050 mg/L",
+      "groundwater_control_standard_category_2": "0.50 mg/L",
+      "agency": "Taiwan Ministry of Environment (MOENV)"
+    },
+    "health_impacts": [
+      "Carcinogenic (skin, lung, bladder, and kidney cancer)",
+      "Peripheral vascular disease (Blackfoot disease, historically significant in Taiwan)",
+      "Skin lesions, hyperpigmentation, and keratosis",
+      "Neurological and cardiovascular toxicity"
+    ],
+    "recommended_remediation": [
+      "Solidification/Stabilization",
+      "Soil Washing (with extracting agents)",
+      "Pump and Treat (with coagulation/filtration or ion exchange for groundwater)",
+      "Permeable Reactive Barriers (PRBs)"
+    ]
+  }
+]

@@ -1,0 +1,135 @@
+{
+  "keelung_city": {
+    "location_name": "基隆市",
+    "soil_type": "砂岩與頁岩互層",
+    "k_value": 0.00005,
+    "porosity": 0.25,
+    "description": "多屬沉積岩，地層較緻密。污染多沿岩石裂隙或順向坡滑動面擴散。"
+  },
+  "taipei_city": {
+    "location_name": "台北市",
+    "soil_type": "松山層沖積粉土與黏土",
+    "k_value": 0.000001,
+    "porosity": 0.45,
+    "description": "盆地地層，黏土成分高，滲透性低。但需注意地下水在砂層間的水平運移。"
+  },
+  "new_taipei_city": {
+    "location_name": "新北市",
+    "soil_type": "安山岩塊與林口層紅土",
+    "k_value": 0.00008,
+    "porosity": 0.35,
+    "description": "地形複雜，包含大屯火山群碎屑岩與台地紅土，擴散路徑受地形起伏影響大。"
+  },
+  "taoyuan_city": {
+    "location_name": "桃園市",
+    "soil_type": "桃園台地紅土與礫石層",
+    "k_value": 0.0001,
+    "porosity": 0.38,
+    "description": "台地結構，滲透係數穩定。礫石層提供地下水快速流動的通道。"
+  },
+  "hsinchu_county": {
+    "location_name": "新竹縣市",
+    "soil_type": "頭嵙山層礫石與砂岩",
+    "k_value": 0.00005,
+    "porosity": 0.30,
+    "description": "丘陵與河谷交錯，地層多砂礫，擴散速度受工業區排水與地形梯度控制。"
+  },
+  "miaoli_county": {
+    "location_name": "苗栗縣",
+    "soil_type": "砂岩、頁岩與薄層黏土",
+    "k_value": 0.00004,
+    "porosity": 0.28,
+    "description": "屬丘陵區，地層傾角大，污染物可能隨岩層層面快速向低處滑移。"
+  },
+  "taichung_city": {
+    "location_name": "台中市",
+    "soil_type": "台中盆地礫石層",
+    "k_value": 0.001,
+    "porosity": 0.32,
+    "description": "厚層礫石堆積，地下水豐沛。污染物一旦進入礫石孔隙，擴散極快且難以攔截。"
+  },
+  "changhua_county": {
+    "location_name": "彰化縣",
+    "soil_type": "濁水溪沖積粉砂層",
+    "k_value": 0.005,
+    "porosity": 0.35,
+    "description": "典型沖積平原。土壤質地輕，滲透率極高，為全台地下水補注與污染高風險區。"
+  },
+  "nantou_county": {
+    "location_name": "南投縣",
+    "soil_type": "變質岩與階地堆積層",
+    "k_value": 0.00001,
+    "porosity": 0.20,
+    "description": "山區地形，需注意污染物沿斷層破碎帶與向河川谷地滲漏的趨勢。"
+  },
+  "yunlin_county": {
+    "location_name": "雲林縣",
+    "soil_type": "厚層沖積細砂與粉土",
+    "k_value": 0.008,
+    "porosity": 0.38,
+    "description": "濁水溪下游扇狀地，地下水位隨季節波動大，地層易受重金屬沈積影響。"
+  },
+  "chiayi_county": {
+    "location_name": "嘉義縣市",
+    "soil_type": "嘉南平原粉砂與黏土",
+    "k_value": 0.003,
+    "porosity": 0.35,
+    "description": "地勢平坦，地下水流速較緩，但長期滲漏會導致大面積土壤鹽化與污染。"
+  },
+  "tainan_city": {
+    "location_name": "台南市",
+    "soil_type": "細砂與潟湖淤泥層",
+    "k_value": 0.001,
+    "porosity": 0.40,
+    "description": "近海地區地下水位高且具鹽份，化學污染物可能與海水發生複合反應。"
+  },
+  "kaohsiung_city": {
+    "location_name": "高雄市",
+    "soil_type": "沖積平原、青灰岩與珊瑚礁岩",
+    "k_value": 0.0005,
+    "porosity": 0.32,
+    "description": "工業重鎮。北區多青灰岩（月世界地貌），南區為重工業區，土層受人為擾動深。"
+  },
+  "pingtung_county": {
+    "location_name": "屏東縣",
+    "soil_type": "屏東平原厚層砂礫石",
+    "k_value": 0.015,
+    "porosity": 0.30,
+    "description": "全台滲透率最高的地層之一。地下水資源極其敏感，污染防範優先度最高。"
+  },
+  "yilan_county": {
+    "location_name": "宜蘭縣",
+    "soil_type": "蘭陽平原礫石與粗砂",
+    "k_value": 0.01,
+    "porosity": 0.35,
+    "description": "湧泉區多。污染物易進入淺層地下水並隨湧泉出露地表。"
+  },
+  "hualien_county": {
+    "location_name": "花蓮縣",
+    "soil_type": "變質岩與沖積扇礫石",
+    "k_value": 0.005,
+    "porosity": 0.25,
+    "description": "地殼運動頻繁，斷層裂隙發達。污染物運移路徑極難透過傳統模型預測。"
+  },
+  "taitung_county": {
+    "location_name": "台東縣",
+    "soil_type": "板岩與碎屑堆積層",
+    "k_value": 0.002,
+    "porosity": 0.28,
+    "description": "地形狹長。需特別注意污染物對東海岸潔淨地下水源的威脅。"
+  },
+  "penghu_county": {
+    "location_name": "澎湖縣",
+    "soil_type": "玄武岩與珊瑚礁碎屑",
+    "k_value": 0.0002,
+    "porosity": 0.20,
+    "description": "玄武岩節理發達，污染物會沿著柱狀節理垂直下滲至含水層。"
+  },
+  "kinmen_county": {
+    "location_name": "金門縣",
+    "soil_type": "花崗片麻岩風化土",
+    "k_value": 0.00001,
+    "porosity": 0.15,
+    "description": "基岩堅硬但風化層疏鬆。地下水儲存空間有限，污染影響具不可逆性。"
+  }
+}

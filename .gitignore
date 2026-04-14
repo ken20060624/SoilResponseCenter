@@ -1,0 +1,18 @@
+# Python 忽略檔案
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# 系統與 IDE
+.DS_Store
+.vscode/
+
+# 專案產出物 (不要傳測試日誌)
+logs/*.txt
+logs/*.md
+*.pdf
+
+# Docker
+.dockerignore

@@ -1,0 +1,89 @@
+[
+    {
+        "contaminant_name": "Trichloroethylene (TCE)",
+        "cas_number": "79-01-6",
+        "type": "Volatile Organic Compound (VOC)",
+        "regulatory_threshold": {
+            "soil_control_standard_general": "60 mg/kg",
+            "groundwater_control_standard_category_1": "0.005 mg/L",
+            "groundwater_control_standard_category_2": "0.050 mg/L",
+            "agency": "Taiwan Ministry of Environment (MOENV)"
+        },
+        "health_impacts": [
+            "致癌性（腎臟、肝臟、非霍奇金淋巴瘤）",
+            "中樞神經系統抑制（頭暈、混亂）",
+            "長期暴露導致肝腎受損"
+        ],
+        "recommended_remediation": [
+            "Soil Vapor Extraction (SVE)",
+            "ISCO",
+            "Air Sparging"
+        ]
+    },
+    {
+        "contaminant_name": "Lead (Pb)",
+        "cas_number": "7439-92-1",
+        "type": "Heavy Metal",
+        "regulatory_threshold": {
+            "soil_control_standard_general": "1000 mg/kg",
+            "soil_control_standard_farmland": "300 mg/kg",
+            "groundwater_control_standard_category_1": "0.050 mg/L",
+            "groundwater_control_standard_category_2": "0.50 mg/L",
+            "agency": "Taiwan Ministry of Environment (MOENV)"
+        },
+        "health_impacts": [
+            "神經系統損害（尤其是兒童認知發育）",
+            "腎功能障礙",
+            "心血管影響（高血壓）"
+        ],
+        "recommended_remediation": [
+            "Soil Washing",
+            "Stabilization",
+            "Excavation"
+        ]
+    },
+    {
+        "contaminant_name": "Cadmium (Cd)",
+        "cas_number": "7440-43-9",
+        "type": "Heavy Metal",
+        "regulatory_threshold": {
+            "soil_control_standard_general": "20 mg/kg",
+            "soil_control_standard_farmland": "5 mg/kg",
+            "groundwater_control_standard_category_1": "0.005 mg/L",
+            "groundwater_control_standard_category_2": "0.050 mg/L",
+            "agency": "Taiwan Ministry of Environment (MOENV)"
+        },
+        "health_impacts": [
+            "慢性腎臟病與腎衰竭",
+            "痛痛病（骨質疏鬆與骨骼脫鈣）",
+            "致癌性（肺、前列腺）"
+        ],
+        "recommended_remediation": [
+            "Soil Washing",
+            "Electrokinetic Remediation",
+            "Stabilization"
+        ]
+    },
+    {
+        "contaminant_name": "Arsenic (As)",
+        "cas_number": "7440-38-2",
+        "type": "Metalloid",
+        "regulatory_threshold": {
+            "soil_control_standard_general": "60 mg/kg",
+            "soil_control_standard_farmland": "60 mg/kg",
+            "groundwater_control_standard_category_1": "0.050 mg/L",
+            "groundwater_control_standard_category_2": "0.50 mg/L",
+            "agency": "Taiwan Ministry of Environment (MOENV)"
+        },
+        "health_impacts": [
+            "致癌性（皮膚、肺、膀胱）",
+            "烏腳病（台灣早期重要地方病）",
+            "皮膚病變與黑色素沉著"
+        ],
+        "recommended_remediation": [
+            "Solidification",
+            "Soil Washing",
+            "PRBs"
+        ]
+    }
+]

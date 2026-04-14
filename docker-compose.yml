@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  streamlit-app:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      # Use host.docker.internal so the container can reach Ollama on the host machine
+      - OLLAMA_HOST=host.docker.internal
+    volumes:
+      # Persist logs and reports on the local filesystem
+      - ./logs:/app/logs
+      - ./reports:/app/reports
+      # Live-update the user manual without rebuilding
+      - ./User_Manual.md:/app/User_Manual.md
+    extra_hosts:
+      # Allows older/different docker engines to resolve host.docker.internal properly
+      - "host.docker.internal:host-gateway"
